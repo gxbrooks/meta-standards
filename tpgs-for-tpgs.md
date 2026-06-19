@@ -24,7 +24,7 @@ A standard topic consists of a document prologue and six subsections:
 | Definitions    | The Definitions section provides definitions for all terms used in the statements section. It is a best practice to define terms before one refers to them, and this template encourages that best practice. |
 | Roles          | The Roles (and Responsibilities) section should define all the major actors (as actors in an [object-oriented design model](https://www.wikiwand.com/en/Object-oriented_design)) and their responsibilities. |
 | Statements     | The statements section contains all the statements that constitute the standard and best practices.                                                                                                          |
-| Commentary     | The Commentary section provides explanations and elaborations on selected statements in the standard so as to provide the rationale, history, or potential future of the statements in the standard.         |
+| Commentary     | The Commentary section explains selected statements: rationale, underlying principles, and how to apply the standard in practice. It is not a changelog or a record of how statement wording evolved. Reserve product-specific procedures for implementation guides or runbooks unless the standard itself is product-scoped. |
 | References     | The References section provides links to other relevant content in the standard or outside it.                                                                                                               |
 
 
