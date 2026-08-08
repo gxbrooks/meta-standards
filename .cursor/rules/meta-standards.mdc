@@ -1,0 +1,10 @@
+---
+alwaysApply: true
+---
+Description: Standards for Spark Observability Project
+alwaysApply: true
+---
+
+Read the \*.md files in the meta-standards project (i.e. ../../../meta-standards/\*.md) to understand the standards for writing standards. Folllow the meta-standards, when updating or writing standards.
+
+Once you have read the files, notify the user that "Meta Standards have been read."
