@@ -21,10 +21,10 @@ A standard topic consists of a document prologue and six subsections:
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Topic Prologue | The topic prologue is the narrative content between the H1 title of a TPG and the first H2 subsection (i.e. the Purpose).                                                                                    |
 | Purpose        | The Purpose section provides the rationale for having the standard, explains the use of the standard, and describes the audiences for which it is intended.                                                  |
-| Definitions    | The Definitions section provides definitions for all terms used in the statements section. It is a best practice to define terms before one refers to them, and this template encourages that best practice. |
+| Definitions    | The Definitions section defines all terms used in the statements section and gives an overview of the concepts and context a reader needs to follow them. It is written as a narrative in logical order, grouped by product where terms belong to one, and illustrated with diagrams or pictures. It is a best practice to define terms before one refers to them, and this template encourages that best practice. |
 | Roles          | The Roles (and Responsibilities) section should define all the major actors (as actors in an [object-oriented design model](https://www.wikiwand.com/en/Object-oriented_design)) and their responsibilities. |
-| Statements     | The statements section contains all the statements that constitute the standard and best practices.                                                                                                          |
-| Commentary     | The Commentary section explains selected statements: rationale, underlying principles, and how to apply the standard in practice. It is not a changelog or a record of how statement wording evolved. Reserve product-specific procedures for implementation guides or runbooks unless the standard itself is product-scoped. |
+| Statements     | The statements section contains all the statements that constitute the standard and best practices. Each statement is short and to the point; rationale belongs in the Commentary.                          |
+| Commentary     | The Commentary section explains selected statements in narrative form: what the practice is, where it applies, why (with its pros and cons), and how to apply it. It is not a changelog or a record of how statement wording evolved. Reserve product-specific procedures for implementation guides or runbooks unless the standard itself is product-scoped. |
 | References     | The References section provides links to other relevant content in the standard or outside it.                                                                                                               |
 
 
@@ -53,10 +53,41 @@ The *Publisher* is the person that publishes content. In many cases it will be t
     2. “Should” and “recommended” for best practices.
     3. “Should not” and “not recommended” for worst practices.
     4. “Must,” “required,” “shall,” “must not,” and “shall not” for mandatory practices.
+  4. Each statement ***should*** be short and to the point: one requirement, with its rationale left to the Commentary.
+  5. A statement ***should*** name the role that must or should act, as defined in the Roles and Responsibilities section, unless the statement applies to everyone. This applies to anti-patterns as well.
+3. Definitions
+  1. The Definitions section ***must*** be written in narrative form. It ***must not*** be a table of terms.
+  2. The term being defined ***must*** be in italics where it is defined.
+  3. Terms that belong to one product ***should*** be grouped under a subsection for that product. Terms that belong to no product (for example, industry terms) ***should*** go in the main Definitions section or in another subsection named for their topic.
+  4. The Definitions section ***should*** give an overview of the concepts and context behind the terms, not only their definitions.
+  5. The Definitions section ***should*** read as a story in logical order: each term ***should*** build on terms already introduced.
+  6. The Definitions section ***should*** include diagrams or pictures that illustrate the terms and concepts and how they relate.
+4. Commentary
+  1. A commentary subsection ***should*** relate to specific statements and ***should*** name them as “Statement n.n”, not as sections.
+  2. A commentary subsection ***should*** be written in narrative form. It ***should not*** label its parts “What”, “Where”, “Why” and “How”.
+  3. The first paragraph of a commentary subsection ***must*** say what the practice is. Where it applies ***may*** qualify that first paragraph.
+  4. A commentary subsection ***must*** explain why the practice exists. The explanation ***should*** include the pros and cons of the practice and of its alternatives, where there are any.
+  5. A commentary subsection ***may*** explain how to apply the practice, with examples, procedures, or configuration snippets.
 
 ## Commentary
 
-None
+### Narrative definitions (Statements 3.1 to 3.6)
+
+A table of terms forces every definition into a cell and every term into alphabetical or arbitrary order, so the reader gets isolated fragments and no picture of how the concepts fit together. A narrative introduces the terms in the order the reader needs them, as part of an explanation of the domain, so that by the end of the Definitions section the reader understands the model that the statements constrain. Italicizing the term where it is defined lets the reader still scan for it.
+
+Grouping by product tells the reader whose vocabulary a term belongs to. That matters when two products use the same word for different things, or different words for the same thing. Industry terms that no product owns stay in the main section, or in a topic subsection such as “Messaging” or “Kubernetes”, ahead of the product terms that build on them.
+
+A diagram often defines a set of related terms better than any amount of prose, because it shows the relationships between them. The cost is upkeep: a diagram has to change when the model does, so keep its source beside the document.
+
+### Short statements that name roles (Statements 2.4 and 2.5)
+
+Readers come back to the Statements section to check what they must do, so a statement should be quick to read and unambiguous. Rationale, examples and exceptions make a statement long and hide its key word, so they belong in the Commentary. Naming the role makes clear who is accountable; a statement such as “Hosts must not carry application tags” leaves it unclear whether the platform engineer who sets the tag, or the administrator who copies it into another system, should act. Statements that apply to everyone, such as one forbidding passive voice, need no role.
+
+### Narrative commentary (Statements 4.1 to 4.5)
+
+Explicit “What / Where / Why / How” labels make each commentary subsection read like a form. A narrative covers the same ground more naturally: the first paragraph says what the practice is, and where it applies when that qualifies the what; the following paragraphs explain why, including the trade-offs against the alternatives; and how-to material follows only when the reader needs it. Not every practice needs a where or a how, but every practice needs a what and a why. The why is the most important part, because it lets a reader decide what to do in a situation the statements did not foresee.
+
+Referring to statements by number (“Statement 2.3”) ties the explanation to the rule it supports, and lets a reader move between the two. Call them statements, not sections, because statements are numbered requirements, not document structure.
 
 ## References
 
