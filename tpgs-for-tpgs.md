@@ -55,6 +55,13 @@ The *Publisher* is the person that publishes content. In many cases it will be t
     4. “Must,” “required,” “shall,” “must not,” and “shall not” for mandatory practices.
   4. Each statement ***should*** be short and to the point: one requirement, with its rationale left to the Commentary.
   5. A statement ***should*** name the role that must or should act, as defined in the Roles and Responsibilities section, unless the statement applies to everyone. This applies to anti-patterns as well.
+  6. Where a standard numbers its section headers, each statement number ***must*** extend the number of the section that contains it.
+    1. Authors ***must not*** number statements in a sequence of their own that runs parallel to the section numbers.
+    2. Authors ***may*** leave section headers unnumbered, in which case statements ***must*** carry a numbering of their own.
+  7. Authors ***should*** nest a statement under the statement it qualifies rather than placing it beside that statement.
+    1. Authors ***must*** nest a statement that states an exception to, or a restriction on, another statement under that statement.
+    2. A nested statement ***must not*** contradict its parent; it ***must*** narrow, except or detail the parent.
+    3. Authors ***should not*** nest statements more than two levels below the section that contains them.
 3. Definitions
   1. The Definitions section ***must*** be written in narrative form. It ***must not*** be a table of terms.
   2. The term being defined ***must*** be in italics where it is defined.
@@ -82,6 +89,22 @@ A diagram often defines a set of related terms better than any amount of prose, 
 ### Short statements that name roles (Statements 2.4 and 2.5)
 
 Readers come back to the Statements section to check what they must do, so a statement should be quick to read and unambiguous. Rationale, examples and exceptions make a statement long and hide its key word, so they belong in the Commentary. Naming the role makes clear who is accountable; a statement such as “Hosts must not carry application tags” leaves it unclear whether the platform engineer who sets the tag, or the administrator who copies it into another system, should act. Statements that apply to everyone, such as one forbidding passive voice, need no role.
+
+### Numbering statements with their sections (Statement 2.6)
+
+A reader who is looking at section 4.3 and finds a statement numbered 3.2 has to hold two numbering schemes in their head and work out which one a cross-reference meant. Two parallel sequences also drift: inserting a section renumbers the headings and leaves the statements behind, so "Statement 3.2" and "section 4.3" slowly stop corresponding to anything. Extending the section number removes the second scheme — 4.3.2 is the second statement of section 4.3, and it stays correct as long as the section does.
+
+The cost is renumbering. Moving a statement between sections changes its number, and every reference to it. That is a real cost, and it is the reason to decide early whether section headers carry numbers at all: a standard with unnumbered headings keeps a single statement sequence that survives reorganization. What a standard must not do is run both schemes at once.
+
+Where the document format can derive the numbers (AsciiDoc section numbering, a Word multilevel list bound to the heading styles), prefer that over typing them, so the two cannot drift apart.
+
+### Nesting qualifications and exceptions (Statement 2.7)
+
+Statements that qualify each other read badly as a flat list. A rule and its exception look like two independent requirements of equal weight, and a reader who stops at the first one gets the wrong answer. Nesting shows the relationship in the structure: the parent is the rule, the children are the cases that narrow it, and reading the parent alone is never actively misleading.
+
+It also helps the writer. If a statement cannot be expressed as a narrowing of its parent, it is usually a different rule that belongs elsewhere — nesting makes the misfit obvious. The limit of two levels below the section exists because deeper nesting stops being readable as a rule and starts being a decision tree, which belongs in the Commentary.
+
+A nested statement must still be a statement in its own right, with its own key word and its own role. "Except on Windows" is not a statement; "Platform engineers *may* omit the agent tag on Windows hosts" is.
 
 ### Narrative commentary (Statements 4.1 to 4.5)
 
