@@ -62,6 +62,9 @@ The *Publisher* is the person that publishes content. In many cases it will be t
     1. Authors ***must*** nest a statement that states an exception to, or a restriction on, another statement under that statement.
     2. A nested statement ***must not*** contradict its parent; it ***must*** narrow, except or detail the parent.
     3. Authors ***should not*** nest statements more than two levels below the section that contains them.
+  8. Authors ***must*** refer to a statement as “Statement *n.n*” and to a commentary subsection as “Commentary *n.n*”, using the standard's own numbering. See the commentary on Statement 2.8.
+    1. Authors ***must not*** type a number that the document format can derive, where the format can derive it.
+    2. Authors ***may*** write a span of consecutive statements as “Statements *n.n* to *n.n*”.
 3. Definitions
   1. The Definitions section ***must*** be written in narrative form. It ***must not*** be a table of terms.
   2. The term being defined ***must*** be in italics where it is defined.
@@ -105,6 +108,14 @@ Statements that qualify each other read badly as a flat list. A rule and its exc
 It also helps the writer. If a statement cannot be expressed as a narrowing of its parent, it is usually a different rule that belongs elsewhere — nesting makes the misfit obvious. The limit of two levels below the section exists because deeper nesting stops being readable as a rule and starts being a decision tree, which belongs in the Commentary.
 
 A nested statement must still be a statement in its own right, with its own key word and its own role. "Except on Windows" is not a statement; "Platform engineers *may* omit the agent tag on Windows hosts" is.
+
+### Naming what a cross-reference points at (Statement 2.8)
+
+A bare number tells the reader nothing about what they are being sent to. “See 5.3.1” could be a statement, a commentary subsection, a figure or a section of prose, and the reader has to follow the link to find out — or, more often, does not follow it. Naming the kind in the reference itself (“Statement 4.3.1”, “Commentary 5.3.1”) lets a reader decide whether the detour is worth taking, and makes the statement and its explanation visibly two different things.
+
+Statement 2.8.1 keeps the numbers honest. A number typed into the reference text is a copy, and copies drift: insert a statement and every typed number after it is wrong, silently, because nothing validates prose. Where the format can derive the number — AsciiDoc cross-references to numbered sections, a Word cross-reference field — let it. Type the number only where the target is not a numbered element the format knows about, and then expect to maintain it.
+
+The two kinds usually need different mechanisms, which is worth knowing before adopting the rule. A commentary subsection is a section, so the format numbers it and a plain cross-reference can render both the signifier and the number. A statement is usually a list item or a paragraph, which the format does not number, so its reference text carries the number and the author maintains it. That asymmetry is a reason to keep statement numbers stable (Statement 2.6) rather than a reason to avoid referring to them.
 
 ### Narrative commentary (Statements 4.1 to 4.5)
 
