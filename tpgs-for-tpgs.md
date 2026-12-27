@@ -41,7 +41,7 @@ The *Publisher* is the person that publishes content. In many cases it will be t
   2. Each topic ***must*** contain a title and six specific subsections.
   3. The title ***must*** be a “Heading 1” section header.
   4. The subsections must be “Heading 2” section headers
-  5. The “Heading 2” subsection titles ***must*** be Purpose, Definitions, Roles & Responsibilities, Standard, Commentary, and References in that order.
+  5. The “Heading 2” subsection titles ***must*** be Purpose, Definitions, Roles & Responsibilities, Statements, Commentary, and References in that order.
   6. Subsections ***may*** contain “Heading 3” or higher subsection in to organize content in any of the six major subsections, with the exception of the Statements subsection.
   7. The Definitions, Commentary, and References sections ***may*** be empty.
   8. The Statements section ***must*** be a block of hierarchical Word list as shown in this Statements section.
@@ -65,6 +65,8 @@ The *Publisher* is the person that publishes content. In many cases it will be t
   8. Authors ***must*** refer to a statement as “Statement *n.n*” and to a commentary subsection as “Commentary *n.n*”, using the standard's own numbering. See the commentary on Statement 2.8.
     1. Authors ***must not*** type a number that the document format can derive, where the format can derive it.
     2. Authors ***may*** write a span of consecutive statements as “Statements *n.n* to *n.n*”.
+  9. Authors ***must not*** use a pronoun in place of the noun that the pronoun refers to.
+    1. Authors ***may*** use a pronoun when the noun is a short distance before the pronoun, and no other noun nearby makes the reference ambiguous or confusing.
 3. Definitions
   1. The Definitions section ***must*** be written in narrative form. It ***must not*** be a table of terms.
   2. The term being defined ***must*** be in italics where it is defined.
@@ -116,6 +118,16 @@ A bare number tells the reader nothing about what they are being sent to. “See
 Statement 2.8.1 keeps the numbers honest. A number typed into the reference text is a copy, and copies drift: insert a statement and every typed number after it is wrong, silently, because nothing validates prose. Where the format can derive the number — AsciiDoc cross-references to numbered sections, a Word cross-reference field — let it. Type the number only where the target is not a numbered element the format knows about, and then expect to maintain it.
 
 The two kinds usually need different mechanisms, which is worth knowing before adopting the rule. A commentary subsection is a section, so the format numbers it and a plain cross-reference can render both the signifier and the number. A statement is usually a list item or a paragraph, which the format does not number, so its reference text carries the number and the author maintains it. That asymmetry is a reason to keep statement numbers stable (Statement 2.6) rather than a reason to avoid referring to them.
+
+### Nouns instead of pronouns (Statement 2.9)
+
+A standard repeats the noun instead of replacing the noun with a pronoun such as “it”, “they”, “this” or “that”. The practice applies to all text in a standard, including captions, column headers and table cells.
+
+Readers of a standard rarely start at the beginning. A reader who follows a cross-reference to one statement, or looks up one row of a table, hasn't read the sentence that a pronoun depends on. Even a reader of the whole text can pick the wrong noun when a sentence contains two. In “The workflow reads the rule before the connector changes it”, the reader can't tell whether the connector changes the workflow or the rule. A wrong guess leads to a wrong configuration. The cost of repeating the noun is a longer and sometimes less elegant sentence, which is a small price in a document that people use to check their work.
+
+Statement 2.9.1 keeps ordinary sentences readable. In “An author who breaks a statement must document their reason”, the pronoun is close to the noun, and no other noun fits.
+
+Replacing the pronoun is only the first step, because the noun can be vague as well. A column header “Where it is set” is unclear, and “Where the field is set” still leaves open which field and which place. “Where in the monitoring product the engineer sets the tag” answers both questions.
 
 ### Narrative commentary (Statements 4.1 to 4.5)
 
