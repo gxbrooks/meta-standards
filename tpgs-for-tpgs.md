@@ -32,7 +32,7 @@ A standard topic consists of a document prologue and six subsections:
 
 The *Standard Author* is the architect or subject matter expert that authors a standard. The standard author is responsible for following the standards and guidelines in the TPG2.
 
-The *Publisher* is the person that publishes content. In many cases the publisher and the standard author are the same person, but not necessarily. The publisher is knowledgeable about the myPepsiCo.com portal. The publisher creates content pages, configures the pages, and populates the pages with web content. If the standard author used this template, then publishing is pretty much a cut and paste activity.
+The *Publisher* is the person that publishes content. In many cases the publisher and the standard author are the same person, but not necessarily. The publisher is knowledgeable about the publishing portal. The publisher creates content pages, configures the pages, and populates the pages with web content. If the standard author used this template, then publishing is pretty much a cut and paste activity.
 
 ## Statements
 
@@ -48,7 +48,7 @@ The *Publisher* is the person that publishes content. In many cases the publishe
 - **2. Content Authoring**
   - **2.1** Each statement in the standard ***must*** have a unique outline number (within the standard) assigned to the statement.
   - **2.2** Content authors ***must*** not use passive voice, especially in a statement.
-  - **2.3** Content authors ***must*** use the key words for authoring standards as defined in [Key Words for Authoring Technical Standards](https://pepsico.sharepoint.com/:w:/r/teams/ServiceProductsArchitecture/Shared%20Documents/General/Meta%20Standards/Key%20Words%20for%20Authoring%20Technical%20Standards.docx?d=wbd410cc52c3a41e3b1479d4210564edc&csf=1&web=1&e=efep6e). These key words include:
+  - **2.3** Content authors ***must*** use the key words for authoring standards as defined in [Key Words for Authoring Technical Standards](https://github.com/gxbrooks/meta-standards/blob/main/keywords-for-standards.md). These key words include:
     - **2.3.1** “May” and “optional” for allowed variations which are not best or worst practices.
     - **2.3.2** “Should” and “recommended” for best practices.
     - **2.3.3** “Should not” and “not recommended” for worst practices.
