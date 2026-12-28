@@ -40,7 +40,7 @@ The *Publisher* is the person that publishes content. In many cases the publishe
   - **1.1** A TPG ***may*** contain one or more standard topics.
   - **1.2** Each topic ***must*** contain a title and six specific subsections.
   - **1.3** The title ***must*** be a “Heading 1” section header.
-  - **1.4** The subsections must be “Heading 2” section headers
+  - **1.4** The subsections ***must*** be “Heading 2” section headers
   - **1.5** The “Heading 2” subsection titles ***must*** be Purpose, Definitions, Roles & Responsibilities, Statements, Commentary, and References in that order.
   - **1.6** Subsections ***may*** contain “Heading 3” or higher subsection in to organize content in any of the six major subsections, with the exception of the Statements subsection.
   - **1.7** The Definitions, Commentary, and References sections ***may*** be empty.
@@ -139,7 +139,7 @@ Referring to statements by number (“Statement 2.3”) ties the explanation to 
 
 ## References
 
-1. [Key Words for Authoring Technical Standards](`)
+1. [Key Words for Authoring Technical Standards](https://github.com/gxbrooks/meta-standards/blob/main/keywords-for-standards.md)
 2. [Technical Writing: Active vs. Passive voice](https://medium.com/@DaphneWatson/technical-writing-active-vs-passive-voice-485dfaa4e498#:~:text=Active%20voice%20is%20considered%20more,preferred%20choice%20for%20Technical%20writing.&text=When%20using%20passive%20voice%2C%20the,used%20to%20create%20passive%20voice.)
 3. [RFC 2360 Guide for Internet Standards Writers](https://www.rfc-editor.org/rfc/rfc2360.html)
 
